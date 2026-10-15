@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width,initial-scale=1.0'>
+    <title>Asiata G.</title>
+    <link rel="shortcut icon" href="Group 2.png" type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f2ef;
+            color: #222
+        }
+
+        header {
+            background: #2d2d2d;
+            color: #fff;
+            padding: 30px 8% 80px
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        nav ul {
+            display: flex;
+            gap: 28px;
+            list-style: none
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #fff
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold
+        }
+
+        .logo span {
+            color: #d99a5d
+        }
+        .ss1{
+            width: 100%;
+            height: 100%;
+        }
+         .ss2{
+            width: 101%;
+            height: 101%;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 50px;
+            margin-top: 60px
+        }
+
+        .hero h1 {
+            font-size: 58px
+        }
+
+        .hero h1 span {
+            color: #d99a5d
+        }
+
+        .hero h2 {
+            margin: 15px 0;
+            color: #d99a5d
+        }
+
+        .hero p {
+            max-width: 500px;
+            line-height: 1.7
+        }
+
+        .btns {
+            margin-top: 25px
+        }
+
+        .btn {
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 15px
+        }
+
+        .primary {
+            background: #d99a5d;
+            color: #fff
+        }
+
+        .secondary {
+            border: 2px solid #d99a5d;
+            color: #d99a5d
+        }
+
+        .photo {
+            width: 340px;
+            height: 390px;
+            background: #555;
+            border-radius: 20px;
+            margin: auto
+        }
+
+        .as{
+            width: 100%;
+            margin-right: 2%;
+        }
+
+        section {
+            padding: 80px 8%
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px
+        }
+
+        .image {
+            height: 420px;
+            background: #bbb;
+            border-radius: 18px
+        }
+        .img2{
+            width: 100%;
+            height: 100%;
+        }
+
+        .info h2,
+        .projects h2 {
+            font-size: 42px;
+            margin-bottom: 20px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 30px
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            margin-top: 35px
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 18px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, .08)
+        }
+
+        .thumb {
+            height: 180px;
+            background: #ddd;
+            border-radius: 12px;
+            margin-bottom: 15px
+        }
+
+        .card h3 {
+            margin-bottom: 8px
+        }
+
+        .card a {
+            text-decoration: none;
+            color: #d99a5d;
+            font-weight: bold
+        }
+
+        @media(max-width:768px) {
+
+            .hero,
+            .about {
+                grid-template-columns: 1fr
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 20px
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center
+            }
+
+            .hero h1 {
+                font-size: 42px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class='logo' > <img src="Group 2.png" alt="" width="150%"> </div>
+            <ul>
+                <li><a href='#'>Home</a></li>
+                <li><a href='#about'>About</a></li>
+                <li><a href='#projects'>Projects</a></li>
+                <li><a href='#'>Contact</a></li>
+            </ul>
+        </nav>
+        <div class='hero'>
+            <div>
+                <h1><span>HELLO,</span><br>I'm Asiata G.</h1>
+                <h2>UI/UX Designer</h2>
+                <p>I'm a design enthusiast and Biochemistry student passionate about learning, designing and creating
+                    user-friendly digital experiences.</p>
+                <div class='btns'><a class='btn primary' href='#'>View Project</a><a class='btn secondary'
+                        href='#'>Download CV</a></div>
+            </div>
+            <div class='photo'> <img src="Frame 6.png" alt="" class="as"></div>
+        </div>
+    </header>
+    <section id='about' class='about'>
+        <div class='image'><img src="Frame 45.png" alt="" class="img2"></div>
+        <div class='info'>
+            <h2>About Me</h2> <br> <br>
+            <p>I'm a UI/UX Designer and Biochemistry student passionate about creating intuitive digital experiences.
+            </p>
+            <div class='grid'>
+                <div>
+                    <h3>Education</h3>
+                    <p>B.Sc. Biochemistry<br>University of Ilorin<br>2024–2028</p>
+                </div>
+                <div>
+                    <h3>Interests</h3>
+                    <ul>
+                        <li>UI/UX</li>
+                        <li>Research</li>
+                        <li>Problem Solving</li>
+                        <li>Learning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id='projects' class='projects'>
+        <h2>My Projects</h2>
+        <div class='cards'>
+            <div class='card'>
+                <div class='thumb'><img src="Screenshot 2026-08-09 at 08.32.27.png" alt="" class="ss1"></div>
+                <h3>TrainUp Fitness</h3>
+                <p>Landing page for a fitness brand.</p><a href='#'>View Case Study →</a>
+            </div>
+            <div class='card'>
+                <div class='thumb'><img src="Screenshot 2026-08-09 at 08.33.02.png" alt="" class="ss1"></div>
+                <h3>Study Hub</h3>
+                <p>Onboarding experience for students.</p><a href='#'>View Case Study →</a>
+            </div>
+            <div class='card'>
+                <div class='thumb'><img src="Screenshot 2026-08-09 at 08.52.28.png" alt="" class="ss1"></div>
+                <h3>SwiftDrop</h3>
+                <p>Food delivery application.</p><a href='#'>View Case Study →</a>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

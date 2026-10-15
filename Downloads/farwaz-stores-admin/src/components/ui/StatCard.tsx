@@ -1,0 +1,1 @@
+import type{LucideIcon}from"lucide-react";export default function StatCard({title,value,icon:Icon}:{title:string;value:string;icon:LucideIcon}){return <div className="stat"><Icon size={20}/><div><small>{title}</small><strong>{value}</strong></div></div>}
