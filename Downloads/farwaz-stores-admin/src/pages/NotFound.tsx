@@ -1,0 +1,1 @@
+import{useNavigate}from"react-router-dom";export default function NotFound(){const n=useNavigate();return <main className="notfound"><b>404</b><h1>Page not found</h1><button className="primary" onClick={()=>n('/dashboard')}>Dashboard</button></main>}

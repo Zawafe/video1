@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Cinderella's Icloud </title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span>☁️</span> Media Vault
+        </div>
+
+        <p>
+            Your private space for storing photos and videos
+        </p>
+    </header>
+
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+
+            <div class="upload-box" id="drop-area">
+
+                <div class="upload-icon">
+                    📁
+                </div>
+
+                <h2>
+                    Upload Photos & Videos
+                </h2>
+
+                <p>
+                    Drag and drop your files here or choose from your device
+                </p>
+
+
+                <label class="upload-button">
+
+                    Choose File
+
+                    <input 
+                        type="file"
+                        id="file-input"
+                        accept="image/*,video/*"
+                        multiple
+                        hidden
+                    >
+
+                </label>
+
+
+                <div id="preview-container"></div>
+
+
+                <button id="upload-btn">
+                    Upload Files
+                </button>
+
+
+                <div class="progress-container">
+                    <div id="progress-bar"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+        <!-- Search Section -->
+        <section class="toolbar">
+
+            <input 
+                type="search"
+                id="search"
+                placeholder="Search your files..."
+            >
+
+
+            <div class="filters">
+
+                <button class="filter active">
+                    All
+                </button>
+
+                <button class="filter">
+                    Images
+                </button>
+
+                <button class="filter">
+                    Videos
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+
+
+        <!-- Gallery -->
+        <section class="gallery-section">
+
+
+            <h2>
+                Your Media
+            </h2>
+
+
+            <div 
+                class="gallery"
+                id="gallery"
+            >
+
+                <!-- Files will appear here using JavaScript -->
+
+
+                <div class="empty-state">
+
+                    <span>
+                        🖼️
+                    </span>
+
+                    <p>
+                        No media uploaded yet
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+    </main>
+
+
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Media Vault. Your private media storage.
+        </p>
+
+    </footer>
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
