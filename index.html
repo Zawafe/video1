@@ -3,19 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Video Download</title>
+  <title>Session Recordings</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="video-box">
-    <video src="Screen Recording 2026-12-16 at 16.47.18.mov" controls></video>
-    <a
-      href="Screen Recording 2026-12-16 at 16.47.18.mov"
-      download="Screen Recording 2026-12-16 at 16.47.18.mov"
-      class="download-link"
-    >
-      Download video
-    </a>
+  <main class="page">
+    <header class="header">
+      <span class="eyebrow">Event Archive</span>
+      <h1>Session Video Downloads</h1>
+      <p>Access available recordings by day. Expired and upcoming sessions are locked.</p>
+    </header>
+
+    <section class="grid" aria-label="Daily video sections">
+      <!-- Day 1: Closed -->
+      <article class="card card--closed">
+        <div class="card__top">
+          <span class="day-label">Day 1 Vid</span>
+          <span class="status status--closed">Closed</span>
+        </div>
+
+        <div class="placeholder placeholder--closed">
+          <span class="placeholder__title">Replay Ended</span>
+          <p class="placeholder__text">
+            Day 1 access has closed and is no longer available to stream or download.
+          </p>
+        </div>
+
+        <button type="button" class="action-btn action-btn--disabled" disabled>
+          Closed
+        </button>
+      </article>
+
+      <!-- Day 2: Active Video -->
+      <article class="card card--active">
+        <div class="card__top">
+          <span class="day-label">Day 2 Vid</span>
+          <span class="status status--active">Available</span>
+        </div>
+
+        <div class="video-frame">
+          <video
+            src="day2-lecture.mp4"
+            controls
+            preload="metadata"
+          ></video>
+        </div>
+
+        <a
+          href="day2-lecture.mp4"
+          download="Screen Recording 2026-12-16 at 16.47.18.mov"
+          class="action-btn action-btn--primary"
+        >
+          Download video
+        </a>
+      </article>
+
+      <!-- Day 3: Coming Soon -->
+      <article class="card card--upcoming">
+        <div class="card__top">
+          <span class="day-label">Day 3 Vid</span>
+          <span class="status status--upcoming">Coming Soon</span>
+        </div>
+
+        <div class="placeholder placeholder--upcoming">
+          <span class="placeholder__title">Coming Soon</span>
+          <p class="placeholder__text">
+            The Day 3 recording hasn&apos;t been released yet. Check back once the session wraps.
+          </p>
+        </div>
+
+        <button type="button" class="action-btn action-btn--disabled" disabled>
+          Coming Soon
+        </button>
+      </article>
+    </section>
   </main>
 </body>
 </html>
